@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mZafen7/mZafen7/5037807237e39c2c549983fdb6edeb87afaefad4/assets/scarlet-rose-v13.svg" alt="mZafen7 — Security, Systems, Code" width="100%"/>
+  <img src="https://raw.githubusercontent.com/mZafen7/mZafen7/d2af07a9cae3d5ce5fd00a371416a721c2a63a21/assets/scarlet-rose-v14.svg" alt="mZafen7 — Security, Systems, Code" width="100%"/>
 </div>
 
 ## About
